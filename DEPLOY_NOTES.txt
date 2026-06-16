@@ -1,0 +1,7 @@
+1) Supabase에서 새 프로젝트 생성
+2) Authentication > Providers > Email 활성화
+3) MVP 테스트 중에는 Confirm email OFF 권장
+4) SQL Editor에서 schema.sql 실행
+5) Vercel 프로젝트 생성 후 환경변수 입력
+6) NEXT_PUBLIC_SUPABASE_URL / NEXT_PUBLIC_SUPABASE_ANON_KEY 설정
+7) 배포 후 Vercel 도메인을 Supabase Redirect URL에 등록
