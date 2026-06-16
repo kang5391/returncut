@@ -55,7 +55,7 @@ export default function AuthForm() {
   return (
     <div className="auth-card">
       <div className="brand-title">리턴컷</div>
-      <div className="brand-sub">원장님, 예약을 새로 받게 해주는 앱이 아니라 기존 손님이 다시 오게 만드는 앱입니다.</div>
+      <div className="brand-sub">이탈 고객을 잡고 재방문을 늘리는 미용실 고객관리 앱</div>
       <div className="tabset">
         <button className={mode === 'login' ? 'active' : ''} onClick={() => setMode('login')} type="button">로그인</button>
         <button className={mode === 'register' ? 'active' : ''} onClick={() => setMode('register')} type="button">회원가입</button>
